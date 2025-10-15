@@ -68,7 +68,11 @@ async def root():
             <h1>🚀 FastAPI CICD Learning</h1>
             <p>Welcome to our simple FastAPI application!</p>
             <div class="highlight">This is a demo to teach students how to setup CICD Pipeline</div>
+<<<<<<< HEAD
             <p>I am Mihir who is learning it</p>
+=======
+            <p>I am Mohneesh who is learning it</p>
+>>>>>>> fcc5fda5efd1a7a1e279617b5eca91bc71b45d2d
             <p>This application demonstrates a basic FastAPI setup that can be used for learning Continuous Integration and Continuous Deployment practices.</p>
             <div class="footer">
                 Built with FastAPI | Ready for CI/CD Pipeline
